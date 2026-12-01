@@ -2,10 +2,15 @@
 
 ## DMPTool Releases
 
-### v5.65
+### v5.66
+- Upgrade gem and JS dependencies
 - Updated the `create` function in `sessions_controller.rb` to keep the User's existing Org if one could not be determined from the email domain. 
 - Fixed password show/hide toggle not working on reset password. Two identical files were loading and had the same calls to `togglisePasswords`. `./src/devise/passwords/edit` was commented out in `application.js`.
-- Updated patch and minor gem dependencies and addressed high vulnerabilities in JS packages.
+- Updated react-router-dom and tinymce.
+
+### v5.65
+- Fixed reported vulnerability where org admins could manage and view users in other organizations
+- Restricted the super admin user editor to super admins
 
 ### v5.64
 - Updated changelog
